@@ -86,7 +86,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "available"
+      "status": "unavailable"
     }
   },
   "R079": {
@@ -134,11 +134,11 @@
     },
     "MK284J/A": {
       "name": "iPhone Duo 1TB スターホワイト",
-      "status": "available"
+      "status": "unavailable"
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "available"
+      "status": "unavailable"
     }
   },
   "R128": {
@@ -164,7 +164,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "available"
+      "status": "unavailable"
     }
   }
 }
