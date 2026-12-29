@@ -26,7 +26,7 @@
     },
     "MK274J/A": {
       "name": "iPhone Duo 512GB ナイトスカイ",
-      "status": "available"
+      "status": "unavailable"
     },
     "MK284J/A": {
       "name": "iPhone Duo 1TB スターホワイト",
@@ -60,7 +60,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "unavailable"
+      "status": "available"
     }
   },
   "R224": {
@@ -86,7 +86,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "unavailable"
+      "status": "available"
     }
   },
   "R079": {
@@ -104,7 +104,7 @@
     },
     "MK274J/A": {
       "name": "iPhone Duo 512GB ナイトスカイ",
-      "status": "available"
+      "status": "unavailable"
     },
     "MK284J/A": {
       "name": "iPhone Duo 1TB スターホワイト",
@@ -112,7 +112,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "unavailable"
+      "status": "available"
     }
   },
   "R718": {
@@ -138,7 +138,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "unavailable"
+      "status": "available"
     }
   },
   "R128": {
@@ -152,7 +152,7 @@
     },
     "MK264J/A": {
       "name": "iPhone Duo 512GB スターホワイト",
-      "status": "unavailable"
+      "status": "available"
     },
     "MK274J/A": {
       "name": "iPhone Duo 512GB ナイトスカイ",
@@ -164,7 +164,7 @@
     },
     "MK294J/A": {
       "name": "iPhone Duo 1TB ナイトスカイ",
-      "status": "unavailable"
+      "status": "available"
     }
   }
 }
